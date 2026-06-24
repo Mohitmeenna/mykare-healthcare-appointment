@@ -1,0 +1,10 @@
+spring:
+  kafka:
+    bootstrap-servers: ${spring.embedded.kafka.brokers}
+
+app:
+  jwt:
+    secret: test-secret-key-for-integration-tests-min-32-chars
+    expiration-ms: 86400000
+  internal:
+    api-key: test-internal-key
